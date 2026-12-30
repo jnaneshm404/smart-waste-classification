@@ -72,7 +72,7 @@ The app is deployed on Streamlit Community Cloud.
 ## Team
 
 - Jnanesh M
-- [Add teammate names here]
+- Harshith Kumar
 
 ## License
 
