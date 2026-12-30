@@ -2,6 +2,8 @@
 
 A Streamlit web application that detects waste items in images and recognizes the environment to provide context-aware disposal recommendations.
 
+**Live demo:** *[smart-waste-classification](https://smart-waste-classification-ai.streamlit.app/)*
+
 ## Features
 
 - **Waste detection** using YOLOv8 (plastic, paper, glass, metal, cardboard, organic)
