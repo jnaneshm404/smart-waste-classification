@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+venv/
+runs/
+
+# Large model weights: exclude from git if hosting them externally (see README Section 7)
+# Comment these two lines out if your files are small enough to commit directly
+app/weights/*.pt
+app/weights/*.pth
