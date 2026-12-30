@@ -1,8 +1,0 @@
-Place your two trained model files here, with these EXACT names:
-
-1. waste_yolov8.pt        <- output of colab/01_train_yolov8_waste_detection.py
-2. scene_classifier.pth   <- output of colab/02_train_environment_classifier.py
-
-If you prefer to host them online instead (recommended for deployment, see
-README.md Section 7), leave this folder empty and set YOLO_WEIGHTS_URL /
-CLASSIFIER_WEIGHTS_URL inside app/model_utils.py instead.
