@@ -224,5 +224,5 @@ else:
 st.markdown("---")
 st.caption(
     "Built with YOLOv8 (Ultralytics), Places365 ResNet50, and Streamlit. "
-    "College project — AI-Powered Smart Waste Classification System."
+    " AI-Powered Smart Waste Classification System."
 )
